@@ -1,0 +1,6 @@
+Structure,MuPrior,TauPrior,ZPrior,Parameter,True,PosteriorMean,Bias,MSE,RMSE,Lower95CrI,Upper95CrI,Coverage,ESS,Rhat
+Independent,"N(0,2²)",HC(1),"Beta(1,1)",mu_theta,0.5,-0.001,-0.501,0.251001,0.501,-0.075,0.074,False,4082,1.0
+Independent,"N(0,2²)",HC(1),"Beta(1,1)",tau,1.0,0.99,-0.010000000000000009,0.00010000000000000018,0.010000000000000009,0.057,1.6,True,1063,1.0
+Independent,"N(0,2²)",HC(1),"Beta(1,1)",sigma_direct,1.2,0.75,-0.44999999999999996,0.20249999999999996,0.44999999999999996,0.12,1.5,True,1128,1.0
+Independent,"N(0,2²)",HC(1),"Beta(1,1)",sigma_collateral,0.8,0.64,-0.16000000000000003,0.02560000000000001,0.16000000000000003,0.026,1.4,True,1142,1.0
+Independent,"N(0,2²)",HC(1),"Beta(1,1)",Z,,0.5,,,,0.057,0.94,,2783,1.0
